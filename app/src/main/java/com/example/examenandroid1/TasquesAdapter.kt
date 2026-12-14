@@ -21,7 +21,11 @@ class TasquesAdapter : RecyclerView.Adapter<TascaViewHolder>() {
     }
 
     override fun onBindViewHolder(holder: TascaViewHolder, position: Int) {
-        holder.renderitza(tasques[position])
+        holder.bind(tasques[position])
+    }
+
+    override fun getItemCount(): Int {
+        return tasques.size
     }
 
 }
