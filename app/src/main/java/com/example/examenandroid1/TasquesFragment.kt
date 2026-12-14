@@ -1,6 +1,5 @@
 package com.example.examenandroid1
 
-import TasquesAdapter
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.appcompat.widget.Toolbar
@@ -35,9 +34,10 @@ class TasquesFragment : Fragment() {
         recyclerView = view.findViewById(R.id.recyclerView)
         chipGroup = view.findViewById(R.id.chipGroup)
 
-        setupRecyclerView()
+
         setupChips()
         setupToolbarBehavior()
+        setupRecyclerView()
 
         // Carregar totes les tasques inicialment
         actualitzarTasques()
@@ -45,6 +45,7 @@ class TasquesFragment : Fragment() {
 
     private fun setupRecyclerView() {
         recyclerView.layoutManager = LinearLayoutManager(requireContext())
+        recyclerView.adapter = TasquesAdapter()
     }
 
     private fun setupChips() {
