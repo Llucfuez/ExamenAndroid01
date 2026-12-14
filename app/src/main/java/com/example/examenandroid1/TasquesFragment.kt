@@ -11,7 +11,7 @@ import android.view.View
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.google.android.material.chip.Chip
 
-class TasquesFragment : Fragment() {
+class TasquesFragment : Fragment(), OnTascaClickListener {
 
     private lateinit var recyclerView: RecyclerView
     private lateinit var chipGroup: ChipGroup
@@ -45,7 +45,7 @@ class TasquesFragment : Fragment() {
 
     private fun setupRecyclerView() {
         recyclerView.layoutManager = LinearLayoutManager(requireContext())
-        recyclerView.adapter = TasquesAdapter()
+        recyclerView.adapter = TasquesAdapter(requireContext())
     }
 
     private fun setupChips() {
@@ -96,5 +96,9 @@ class TasquesFragment : Fragment() {
             TasquesRepository.tasques
         }
         adapter.setTasques(tasquesFiltrades)
+    }
+
+    override fun onTascaClick(tasca: Tasca) {
+        parentFragmentManager.beginTransaction().replace(R.id.contenedor, EditarTascaFragment()).addToBackStack(null).commit()
     }
 }

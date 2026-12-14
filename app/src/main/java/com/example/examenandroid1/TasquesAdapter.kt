@@ -5,9 +5,10 @@ import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
 import com.example.examenandroid1.databinding.ItemTascaBinding
 
-class TasquesAdapter : RecyclerView.Adapter<TascaViewHolder>() {
+class TasquesAdapter(private val listener: OnTascaClickListener) : RecyclerView.Adapter<TascaViewHolder>() {
 
     private var tasques = listOf<Tasca>()
+
 
     fun setTasques(novesTasques: List<Tasca>) {
         tasques = novesTasques
@@ -20,11 +21,18 @@ class TasquesAdapter : RecyclerView.Adapter<TascaViewHolder>() {
     }
 
     override fun onBindViewHolder(holder: TascaViewHolder, position: Int) {
-        holder.bind(tasques[position])
+        val tasca = tasques[position]
+        holder.bind(tasca)
+        holder.binding.root.setOnClickListener {
+            listener.onTascaClick(tasca)
+        }
+
     }
 
     override fun getItemCount(): Int {
         return tasques.size
     }
+
+
 
 }

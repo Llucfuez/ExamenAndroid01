@@ -28,28 +28,28 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             style="@style/Widget.Material3.Chip.Filter"
-            android:text="Totes" />
+            android:text="@string/Totes" />
 
         <com.google.android.material.chip.Chip
             android:id="@+id/chipFeina"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             style="@style/Widget.Material3.Chip.Filter"
-            android:text="Feina" />
+            android:text="@string/Feina" />
 
         <com.google.android.material.chip.Chip
             android:id="@+id/chipFamilia"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             style="@style/Widget.Material3.Chip.Filter"
-            android:text="Família" />
+            android:text="@string/Família" />
 
         <com.google.android.material.chip.Chip
             android:id="@+id/chipPersonal"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             style="@style/Widget.Material3.Chip.Filter"
-            android:text="Personal" />
+            android:text="@string/Personal" />
     </com.google.android.material.chip.ChipGroup>
 
     <androidx.recyclerview.widget.RecyclerView

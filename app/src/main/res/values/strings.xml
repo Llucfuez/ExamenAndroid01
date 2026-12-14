@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">ExamenAndroid1</string>
+    <string name="DetallTasca">Detall de la Tasca</string>
+    <string name="NomTasca">Nom de la tasca</string>
+    <string name="Categoria">Categoria</string>
+    <string name="Estat">Estat</string>
+    <string name="Data">Data</string>
+    <string name="Tancar">Tancar</string>
+    <string name="Totes">Totes</string>
+    <string name="Feina">Feina</string>
+    <string name="Família">Família</string>
+    <string name="Personal">Personal</string>
 </resources>
